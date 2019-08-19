@@ -1,8 +1,10 @@
 Izveštaji:
 
-1. Postavljanje scene. 
+1. Postavljena je scena. 
    ![](https://github.com/MATF-RG18/RG101-choreo-maker/blob/master/screenshots/izvestaj_1.png)
    Plan za sledeći izveštaj je postavljanje podijuma i pogleda.
 
-
+2. Iscrtan je podijum i postavljen pogled.
+   ![](https://github.com/MATF-RG18/RG101-choreo-maker/blob/master/screenshots/izvestaj_2.png)
+   Plan za sledeći izvaštaj je iscrtavanje lopti koje predstavljaju plesače. 
  
