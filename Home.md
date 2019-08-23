@@ -14,7 +14,7 @@ Izveštaji:
 
 
 3. Iscrtane su lopte koje predstavljaju igrače i svakoj je dodeljen broj.
-
+   ![](https://github.com/MATF-RG18/RG101-choreo-maker/blob/master/screenshots/izvestaj_3.png)
    Plan za sledeći izveštaj je da se omogući kretanje lopti po popodijumu pomoću strelica na tastaturi.
 
  
