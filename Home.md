@@ -42,10 +42,10 @@ Izveštaji:
 8. Omogućeno je čitanje i čuvanje mera, kao i nadovezivaje mera na već postojeće.
    Ukoliko korisnik želi da čita linije iz fajla potrebno je pokrenuti program sa opcijom -r, a za čuvanje potrebno je  pritisnuti taster S.
 
-Primer datoteke iz koje se čitaju mere:
-![](https://github.com/MATF-RG18/RG101-choreo-maker/blob/master/screenshots/izvestaj_8.png)
+   Primer datoteke iz koje se čitaju mere:
+   ![](https://github.com/MATF-RG18/RG101-choreo-maker/blob/master/screenshots/izvestaj_8.png)
   
 
-
+   [Čitanje iz fajla](https://github.com/MATF-RG18/RG101-choreo-maker/blob/master/videos/izvestaj_8.avi)
 
  
