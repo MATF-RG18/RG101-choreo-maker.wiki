@@ -35,6 +35,8 @@ Izveštaji:
 
 7. Omogućeno je pomeranje kamere pomoću slova p(gore), P(dole), t(desno) i T(levo), ali je moguće kameru pomerati ulevo samo ako je ona već pomerena udesno. Isto važi i za pomeranje nadole jer nema svrhe gledati ispod podijuma.
 
+   [Kamera](https://github.com/MATF-RG18/RG101-choreo-maker/blob/master/videos/izvestaj_7.avi)
+
    Plan za sledeći izveštaj je da se omogući čitanje mera (linija) iz fajla i pokretanje simulacije tih mera, i ispisivanje mera u fajl, kao i mogućnost nadovezivanja mera na već postojeće mere pročitane u fajlu.
 
 8. Omogućeno je čitanje i čuvanje mera, kao i nadovezivaje mera na već postojeće.
