@@ -9,7 +9,7 @@ Izveštaji:
 
 2. Iscrtan je podijum i postavljen pogled.
    ![](https://github.com/MATF-RG18/RG101-choreo-maker/blob/master/screenshots/izvestaj_2.png)
-   Plan za sledeći izvaštaj je iscrtavanje lopti koje predstavljaju plesače. 
+   Plan za sledeći izveštaj je iscrtavanje lopti koje predstavljaju plesače. 
  
 
 
@@ -28,14 +28,17 @@ Izveštaji:
 6. Omogućena je simulacija kretanja.
 
 
-   Plan za sledeći izveštaj je da se podesi pomeranje kamere nagore i u stranu.
+   Plan za sledeći izveštaj je da se podesi pomeranje kamere.
 
 7. Omogućeno je pomeranje kamere pomoću slova p(gore), P(dole), t(desno) i T(levo), ali je moguće kameru pomerati ulevo samo ako je ona već pomerena udesno. Isto važi i za pomeranje nadole jer nema svrhe gledati ispod podijuma.
 
-   Plan za sledeći izveštaj je da se omogući čitanje linija mera iz fajla i pokretanje simulacije tih mera, i ispisivanje mera u fajl, kao i mogućnost nadovezivanja mera na već postojeće mere pročitane u fajlu.
+   Plan za sledeći izveštaj je da se omogući čitanje mera (linija) iz fajla i pokretanje simulacije tih mera, i ispisivanje mera u fajl, kao i mogućnost nadovezivanja mera na već postojeće mere pročitane u fajlu.
 
 8. Omogućeno je čitanje i čuvanje mera, kao i nadovezivaje mera na već postojeće.
-   Ukoliko korisnik želi da čita linije iz fajla potrebno je pokrenuti program sa opcijom -r, a za cuvanje potrebno je potrebno pritsnuti taster S.
+   Ukoliko korisnik želi da čita linije iz fajla potrebno je pokrenuti program sa opcijom -r, a za čuvanje potrebno je  pritisnuti taster S.
+
+Primer datoteke iz koje se čitaju mere:
+![](https://github.com/MATF-RG18/RG101-choreo-maker/blob/master/screenshots/izvestaj_8.png)
   
 
 
