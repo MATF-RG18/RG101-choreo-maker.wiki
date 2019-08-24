@@ -29,6 +29,7 @@ Izveštaji:
 
 6. Omogućena je simulacija kretanja.
 
+   [Simulacija](https://github.com/MATF-RG18/RG101-choreo-maker/blob/master/videos/izvestaj_6.avi)
 
    Plan za sledeći izveštaj je da se podesi pomeranje kamere.
 
