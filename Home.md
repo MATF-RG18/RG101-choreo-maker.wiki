@@ -23,6 +23,8 @@ Izveštaji:
 
 5. Nije uspelo kretanje preko strelica, jer iz nekog razloga vidi strelice kao neko drugo slovo, tako da se lopte kreću   pomoću slova f(napred), b(nazad), l(levo) i d(desno).
 
+   [Kretanje preko tastaure](https://github.com/MATF-RG18/RG101-choreo-maker/blob/master/videos/izvestaj_5.avi)   
+
    Plan za sledeći izveštaj je da se omogući simulacija kretanja.
 
 6. Omogućena je simulacija kretanja.
