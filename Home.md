@@ -49,3 +49,12 @@ Izveštaji:
    [Čitanje iz fajla](https://github.com/MATF-RG18/RG101-choreo-maker/blob/master/videos/izvestaj_8.avi)
 
  
+
+
+
+
+
+
+
+
+Izveštaji malo kasne,jer nikako nisam mogla da se setim da snimim ekran :)
